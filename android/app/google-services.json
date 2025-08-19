@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "789974907475",
+    "project_id": "pickmeup-cembra",
+    "storage_bucket": "pickmeup-cembra.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:789974907475:android:7eb2dda0e76fb3cff464a6",
+        "android_client_info": {
+          "package_name": "com.example.hello_world"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUTa7oJhCWndc0E-8E7V5QvlGpWhWzm2I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
